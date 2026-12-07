@@ -69,3 +69,5 @@ The app now opens on a **sign-in screen**; nothing is accessible without a valid
 - **Display mode** choices (on the login screen and top-right of the main window, remembered between runs): System Default, Day Mode (Light), Night Mode (Dark), High Contrast.
 - `Log out` returns to the sign-in screen.
 
+|Name|.              |   id number|
+Nyakeh J. Magbity.   905005893
