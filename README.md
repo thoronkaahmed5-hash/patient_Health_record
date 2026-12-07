@@ -2,9 +2,9 @@
 
 A complete, Digital Public Goods (DPG)-aligned desktop **Patient Health Record (PHR) System** built with **Python**, **PostgreSQL**, and **PyQt6**.
 
-## Project Folder Structure
+## PROJECT FOLDER  STRUCTURE 
 
-```text
+```Text
 patient_health_record_system/
 ├── database/
 │   ├── schema.sql              # Tables, CASCADE FKs, CHECK constraints, Indexes, Views, Triggers & Seeds
@@ -23,7 +23,7 @@ patient_health_record_system/
 └── README.md                   # Documentation & Hardcopy Submission Guide
 ```
 
-## Rubric Coverage Matrix
+## RUBRIC Coverage Matrix
 
 | Rubric Area | Implementation Details |
 | :--- | :--- |
